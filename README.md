@@ -10,17 +10,16 @@ npm run dev
 Brauzerda `http://localhost:5173` ochiladi, chapdagi menyudan o'z ismingizni tanlang.
 
 ## Siz qayerda ishlaysiz
-Har kimning o'z papkasi bor, faqat shu papkada ishlang:
+Har kimning o'z sahifa fayli bor, faqat shu faylda yozing:
 
-| Kim | Papka |
+| Kim | Fayl |
 |---|---|
-| Abbos | `src/members/Abbos/` |
-| Baxti | `src/members/Baxti/` |
-| Oqil | `src/members/Oqil/` |
-| Xoji | `src/members/Xoji/` |
+| Abbos | `src/pages/Abbos.jsx` |
+| Baxti | `src/pages/Baxti.jsx` |
+| Oqil | `src/pages/Oqil.jsx` |
+| Xoji | `src/pages/Xoji.jsx` |
 
-Papkada ikkita tayyor fayl bor: `Ism.jsx` (sahifa) va `Ism.css` (uslub). Yangi komponent kerak bo'lsa shu papkaga fayl qo'shing.
-Boshqalarning papkasiga tegmasangiz, conflict bo'lmaydi.
+Boshqalarning fayliga tegmasangiz, conflict bo'lmaydi.
 Umumiy narsa kerak bo'lsa (tugma, jadval) team leadga ayting, `src/components/shared/` ga qo'shadi.
 
 ## Git
