@@ -7,22 +7,24 @@ React + Vite + React Router. Team lead: Sayidislom. Dizayn: Figma (havola jamoa 
 npm install
 npm run dev
 ```
+Brauzerda `http://localhost:5173` ochiladi, chapdagi menyudan o'z ismingizni tanlang.
 
-## Kim nima qiladi
-| Kim | Sahifa fayli | Komponentlar papkasi |
-|---|---|---|
-| Abbos | `src/pages/Abbos.jsx` | `src/components/abbos/` |
-| Baxti | `src/pages/Baxti.jsx` | `src/components/baxti/` |
-| Oqil | `src/pages/Oqil.jsx` | `src/components/oqil/` |
-| Xoji | `src/pages/Xoji.jsx` | `src/components/xoji/` |
-| Team lead | `Dashboard.jsx`, `src/layout/`, `src/components/shared/` | |
+## Siz qayerda ishlaysiz
+Har kimning o'z papkasi bor, faqat shu papkada ishlang:
 
-Faqat o'z fayllaringiz va papkangizda ishlang — shunda conflict bo'lmaydi.
-Umumiy narsa kerak bo'lsa (tugma, jadval, rang) team leadga ayting, `shared/` ga qo'shadi.
+| Kim | Papka |
+|---|---|
+| Abbos | `src/members/Abbos/` |
+| Baxti | `src/members/Baxti/` |
+| Oqil | `src/members/Oqil/` |
+| Xoji | `src/members/Xoji/` |
 
-## Git qoidalari
-1. `main` ga to'g'ridan-to'g'ri push qilmang.
-2. O'z branch'ingizni oching: `git checkout -b abbos/sahifa` (ism/nima).
-3. Kichik-kichik commit qiling, push qiling: `git push -u origin abbos/sahifa`.
-4. GitHub'da Pull Request oching, team lead ko'rib `main` ga qo'shadi.
-5. Ish boshlashdan oldin: `git pull origin main`.
+Papkada ikkita tayyor fayl bor: `Ism.jsx` (sahifa) va `Ism.css` (uslub). Yangi komponent kerak bo'lsa shu papkaga fayl qo'shing.
+Boshqalarning papkasiga tegmasangiz, conflict bo'lmaydi.
+Umumiy narsa kerak bo'lsa (tugma, jadval) team leadga ayting, `src/components/shared/` ga qo'shadi.
+
+## Git
+1. `git pull origin main`
+2. `git checkout -b oqil/sahifa` (ism/nima)
+3. Ishlang, `git add .`, `git commit -m "nima qildingiz"`, `git push -u origin oqil/sahifa`
+4. GitHub'da Pull Request oching. `main` ga to'g'ridan-to'g'ri push qilmang.
