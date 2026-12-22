@@ -13,7 +13,7 @@ export default function App() {
         <Route index element={<Dashboard />} />
         <Route path="abbos" element={<Abbos />} />
         <Route path="baxti" element={<Baxti />} />
-        <Route path="oqil" element={<Oqil />} />
+        <Route path="oqil/*" element={<Oqil />} />
         <Route path="xoji" element={<Xoji />} />
       </Route>
     </Routes>
